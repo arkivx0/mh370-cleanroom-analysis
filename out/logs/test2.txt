@@ -1,0 +1,29 @@
+/workspace/mh370-cleanroom/code/test2_pair.py:30: RuntimeWarning: Mean of empty slice
+  a = a[msk]; b = b[msk]; a = a - a.mean(); b = b - b.mean()
+/workspace/mh370-cleanroom/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+unique frames with plane segmented: 690 of 2045
+disputed   n=123 res_ncc  mean=-0.0015 sd=0.0205 p50=-0.0002 max=0.0480
+disputed   n=123 halo_ncc mean=0.0056 sd=0.0429 p50=0.0059 max=0.1790
+disputed   n=123 raw_ncc  mean=0.1230 sd=0.2188 p50=0.1911 max=0.5169
+disputed   n=123 scale    mean=1.0472 sd=0.4134 p50=0.9019 max=3.7974
+adjacent   n=145 res_ncc  mean=0.1909 sd=0.2116 p50=0.1177 max=0.9314
+adjacent   n=145 halo_ncc mean=0.3618 sd=0.3327 p50=0.3736 max=0.8914
+adjacent   n=145 raw_ncc  mean=0.7414 sd=0.3713 p50=0.9538 max=0.9930
+adjacent   n=145 scale    mean=0.9883 sd=0.0885 p50=0.9999 max=1.1406
+random_2s  n=300 res_ncc  mean=0.1392 sd=0.1674 p50=0.0842 max=0.7125
+random_2s  n=300 halo_ncc mean=0.3620 sd=0.3144 p50=0.3828 max=0.8060
+random_2s  n=300 raw_ncc  mean=0.8175 sd=0.3085 p50=0.9518 max=0.9894
+random_2s  n=300 scale    mean=1.0708 sd=0.7749 p50=0.9989 max=11.2684
+random_any n=300 res_ncc  mean=0.1084 sd=0.1572 p50=0.0422 max=0.7555
+random_any n=300 halo_ncc mean=0.2753 sd=0.2986 p50=0.2467 max=0.8749
+random_any n=300 raw_ncc  mean=0.5971 sd=0.4505 p50=0.9142 max=0.9912
+random_any n=300 scale    mean=1.1867 sd=1.5912 p50=0.9996 max=19.4591
+best disputed pair by res_ncc: {'a': 1082, 'b': 1120, 'ta': 45.083333333333336, 'tb': 46.666666666666664, 'scale': 0.8909866809844971, 'raw_ncc': 0.20236137509346008, 'res_ncc': 0.048046763986349106, 'halo_ncc': 0.0275534950196743, 'maxabs_full': 136}
+  res_ncc: best disputed 0.0480 -> pct rank among random_2s: 41.7%  z=-0.54
+  res_ncc: best disputed 0.0480 -> pct rank among random_any: 52.0%  z=-0.38
+  res_ncc: best disputed 0.0480 -> pct rank among adjacent: 35.9%  z=-0.68
+  halo_ncc: best disputed 0.0276 -> pct rank among random_2s: 20.7%  z=-1.06
+  halo_ncc: best disputed 0.0276 -> pct rank among random_any: 38.7%  z=-0.83
+  halo_ncc: best disputed 0.0276 -> pct rank among adjacent: 28.3%  z=-1.00
+non-adjacent near-duplicate unique frames: 6896 [(298, 302, 0.49609375), (299, 302, 0.4921875), (471, 474, 0.4934895932674408), (475, 478, 0.4723307192325592), (475, 479, 0.4986979067325592), (476, 479, 0.4892578125), (477, 483, 0.4840494692325592), (478, 483, 0.4990234375), (479, 484, 0.4973958432674408), (481, 484, 0.4889322817325592)]

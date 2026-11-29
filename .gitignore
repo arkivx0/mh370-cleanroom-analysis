@@ -1,0 +1,13 @@
+venv/
+work/
+__pycache__/
+*.pyc
+footage/*.mp4
+footage/*.bin
+test4_clouds/stock/
+test4_clouds/controls/
+test4_clouds/frames/
+test4_clouds/frames_dense/
+test4_clouds/provenance/jonas_raw.bin
+test4_clouds/provenance/*.html
+test4_clouds/provenance/gif_frame*.png

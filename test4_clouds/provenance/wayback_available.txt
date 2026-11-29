@@ -1,0 +1,30 @@
+cgtextures.com/texview.php?id=75131 20120101: {"url": "cgtextures.com/texview.php?id=75131", "archived_snapshots": {}, "timestamp": "20120101"}
+cgtextures.com/texview.php?id=75131 20140301: {"url": "cgtextures.com/texview.php?id=75131", "archived_snapshots": {}, "timestamp": "20140301"}
+cgtextures.com/texview.php?id=75123 20120101: {"url": "cgtextures.com/texview.php?id=75123", "archived_snapshots": {}, "timestamp": "20120101"}
+cgtextures.com/texview.php?id=75123 20140301: {"url": "cgtextures.com/texview.php?id=75123", "archived_snapshots": {}, "timestamp": "20140301"}
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_1_thumblarge.jpg 20120101: {"url": "cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_1_thumblarge.jpg", "archived_snapshots": {}, "timestamp": "20120101"}
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_1_thumblarge.jpg 20140301: {"url": "cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_1_thumblarge.jpg", "archived_snapshots": {}, "timestamp": "20140301"}
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_1_thumblarge.jpg 20120101: {"url": "cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_1_thumblarge.jpg", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20140214004135/http://cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_1_thumblarge.jpg", "timestamp": "20140214004135"}}, "timestamp": "20120101"}
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_1_thumblarge.jpg 20140301: {"url": "cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_1_thumblarge.jpg", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20140214004135/http://cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_1_thumblarge.jpg", "timestamp": "20140214004135"}}, "timestamp": "20140301"}
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_1_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_1_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_2_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_2_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_3_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_3_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_4_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_4_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_5_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0028_5_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0027_1_thumblarge.jpg -> 20130930063705
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0027_1_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0027_2_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0027_2_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_2_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_2_thumb.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_3_thumblarge.jpg -> none
+cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0029_3_thumb.jpg -> none
+cgtextures.com/texview.php?id=75131&PHPSESSID= -> {"url": "cgtextures.com/texview.php?id=75131&PHPSESSID=", "archived_snapshots": {}, "timestamp": "20120601"}
+www.cgtextures.com/texview.php?id=75131 -> {"url": "www.cgtextures.com/texview.php?id=75131", "archived_snapshots": {}, "timestamp": "20120601"}
+www.cgtextures.com/texview.php?id=75123 -> {"url": "www.cgtextures.com/texview.php?id=75123", "archived_snapshots": {}, "timestamp": "20120601"}
+www.cgtextures.com/textures.php?t=browse&q=26538 -> {"url": "www.cgtextures.com/textures.php?t=browse&q=26538", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20120702013443/http://www.cgtextures.com:80/textures.php?t=browse&q=26538", "timestamp": "20120702013443"}}, "timestamp": "20120601"}

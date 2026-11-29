@@ -1,0 +1,35 @@
+unique frames with whole plane segmented: 192
+done disputed 240
+done adjacent 147
+done random_2s 200
+done random_any 200
+disputed   n=240 registered(raw>=0.9)=1
+    res_ncc  mean=0.3134 median=0.3134 p95=0.3134 max=0.3134
+    ring_ncc mean=0.3917 median=0.3917 p95=0.3917 max=0.3917
+    raw_ncc  mean=0.9912 median=0.9912 p95=0.9912 max=0.9912
+    scale    mean=1.1600 median=1.1600 p95=1.1600 max=1.1600
+adjacent   n=147 registered(raw>=0.9)=24
+    res_ncc  mean=0.4279 median=0.4025 p95=0.5982 max=0.6608
+    ring_ncc mean=0.4227 median=0.4467 p95=0.6208 max=0.6381
+    raw_ncc  mean=0.9379 median=0.9333 p95=0.9766 max=0.9930
+    scale    mean=0.9996 median=1.0000 p95=1.0100 max=1.0100
+random_2s  n=200 registered(raw>=0.9)=41
+    res_ncc  mean=0.4577 median=0.4491 p95=0.5411 max=0.5411
+    ring_ncc mean=0.4221 median=0.4069 p95=0.5579 max=0.5619
+    raw_ncc  mean=0.9464 median=0.9466 p95=0.9717 max=0.9717
+    scale    mean=0.9737 median=0.9700 p95=0.9900 max=1.0000
+random_any n=200 registered(raw>=0.9)=7
+    res_ncc  mean=0.4280 median=0.4393 p95=0.5040 max=0.5207
+    ring_ncc mean=0.4583 median=0.5556 p95=0.5890 max=0.6009
+    raw_ncc  mean=0.9467 median=0.9624 p95=0.9810 max=0.9885
+    scale    mean=0.9828 median=0.9900 p95=1.0069 max=1.0100
+top disputed pairs by structural fit:
+    {'a': 1083, 'b': 1132, 'ta': 45.125, 'tb': 47.1667, 'scale': 1.16, 'tm_score': 0.9994, 'raw_ncc': 0.9912, 'res_ncc': 0.3134, 'ring_ncc': 0.3917}
+    {'a': 1080, 'b': 1131, 'ta': 45.0, 'tb': 47.125, 'scale': 1.17, 'tm_score': 0.981, 'raw_ncc': 0.8881, 'res_ncc': 0.1107, 'ring_ncc': 0.0801}
+    {'a': 1084, 'b': 1126, 'ta': 45.1667, 'tb': 46.9167, 'scale': 1.14, 'tm_score': 0.9872, 'raw_ncc': 0.8873, 'res_ncc': 0.1352, 'ring_ncc': 0.1852}
+    {'a': 1086, 'b': 1126, 'ta': 45.25, 'tb': 46.9167, 'scale': 1.13, 'tm_score': 0.9859, 'raw_ncc': 0.8851, 'res_ncc': 0.1646, 'ring_ncc': 0.1912}
+    {'a': 1080, 'b': 1130, 'ta': 45.0, 'tb': 47.0833, 'scale': 1.17, 'tm_score': 0.9779, 'raw_ncc': 0.8844, 'res_ncc': 0.1209, 'ring_ncc': 0.0853}
+    {'a': 1086, 'b': 1128, 'ta': 45.25, 'tb': 47.0, 'scale': 1.14, 'tm_score': 0.9873, 'raw_ncc': 0.8824, 'res_ncc': 0.1525, 'ring_ncc': 0.1155}
+    {'a': 1087, 'b': 1120, 'ta': 45.2917, 'tb': 46.6667, 'scale': 1.11, 'tm_score': 0.9867, 'raw_ncc': 0.8771, 'res_ncc': 0.1284, 'ring_ncc': 0.2194}
+    {'a': 1084, 'b': 1130, 'ta': 45.1667, 'tb': 47.0833, 'scale': 1.15, 'tm_score': 0.986, 'raw_ncc': 0.8679, 'res_ncc': 0.0899, 'ring_ncc': 0.201}
+non-consecutive literal duplicates (max|diff|<=3): 3 [(1489, 2584, 0), (1489, 3132, 0), (2584, 3132, 0)]

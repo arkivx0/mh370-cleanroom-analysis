@@ -1,0 +1,12 @@
+numpy==2.5.5
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+pillow==13.0.0
+rawpy==0.28.0
+ExifRead==3.5.1
+requests==2.34.2
+# footage download helpers
+yt-dlp
+gdown
+# also needs the ffmpeg binary on PATH

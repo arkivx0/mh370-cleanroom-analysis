@@ -1,0 +1,64 @@
+# MH370 "teleportation" videos: clean-room forensic analysis
+
+This is an independent analysis of the two 2014 MH370 videos, the "drone/UAV" thermal clip and the "satellite" stereo clip. It runs five tests and asks whether the clips are genuine sensor recordings or composites.
+
+**Clean-room statement.** No code, data, match images, overlays or written analysis by Mick West, Metabunk, Alex Boge
+(DrestinBlack), WSAdvisor (WSA) or similar debunk or support write-ups were used. The claims being tested were taken
+only as *hypotheses*. Third-party sites were used only as **file mirrors**: nyxwulf/forensic_video for the video files, Google Drive mirrors, and Textures.com and the photographer's own
+archive for the claimed stock photos. All code here is original. The sensor comparison (Test 5) cites only manufacturer and agency documents
+or our own measurements.
+
+## Results at a glance
+
+| # | Question | Result | Verdict |
+|---|---|---|---|
+| 1 | Does the noise/grain repeat in a loop? | **Drone:** grain repeats at lags of 32 and 64 unique frames (t = 9.0 / 9.3 in luma, 7.6 / 8.7 in Cb). Matching strips are displaced by multiples of 16 px in 19/19 and 48/52 cases. Controls and fresh-grain calibration show nothing; an injected 32-frame loop is detected. **Satellite:** nothing detected | Drone: supports a **looped, re-shuffled grain overlay** (not sensor noise). Satellite: inconclusive (weak copy) |
+| 2 | Is the plane at 00:47 a rescaled copy of 00:45? | Frame 1083 → frame 1132 at scale 1.16 has a template-match score of 0.9994, above all 200 random 2-s pairs (max 0.9971) and above the 99th percentile of adjacent frames. Not a literal duplicate | Supports **paste/rescale** of the plane layer; grain-level comparison inconclusive |
+| 3 | Does the grain near the plane move with the plane (satellite)? | The ring around the plane follows the background, not the plane | Inconclusive, leaning against "grain moves with plane" |
+| 4 | Is the satellite background a stock cloud photo? | Textures.com Aerials0028_4 = RAW IMG_1844 (EXIF 2012-01-25), mirrored, matches frames 1200–1600: up to 44 RANSAC inliers, NCC 0.937. In about 8,000 control trials the best control reached 6 inliers. The simulated ceiling for a true match after processing is NCC about 0.92–0.93 | **Supports stock-photo composite** for the late part of the clip. Frames 0–1100 not matched. Pre-2014 public availability of these exact images not directly verified |
+| 5 | Does either clip look like a real sensor of the claimed type? | **Drone:** rainbow palette and no symbology at all (MTS-class IR is monochrome white-hot/black-hot with dense symbology); grain cycles rather than being fixed to the sensor; the flash renders *colder* than the sky. **Satellite:** shows a sunlit daylight scene, which conflicts with the radar/Inmarsat timeline (the location would be in darkness about 18:50 UTC); geostationary orbit can't resolve this detail (about 18 m aperture needed); the 3D is a depth ramp with the plane at the clouds' depth (consistent with 2D-to-3D conversion); plane speed relative to clouds is about 93 kt (well below a 777's minimum) | Neither clip matches the claimed sensor. Some features do fit (see test5_sensors/README.md) |
+
+**Overall assessment:** about 90–95% likely that both clips are fabricated composites (CGI plane layer, looped grain, stock
+cloud background). On sensor evidence alone (Test 5) it is medium-high, about 80%.
+Points that genuinely fit the "real" case: the drone's 4:3 frame matches RS-170 targeting-pod video; the thermal signature is plausible (warm
+airframe, hottest engines); the satellite coordinates change smoothly and sit near the Nicobar Islands, within reach of the last radar fix;
+low-orbit satellites can reach this level of detail.
+
+## Layout
+- `TESTS_1-3.md`: full method and results for Tests 1–3. Code in `code/`, results in `out/`, plots in `plots/`.
+- `test4_clouds/`: stock-cloud match (README, code, out, plots, provenance metadata).
+- `test5_sensors/`: comparison with real sensors (README with primary-source URLs, code, json, plots, frames).
+- `FOOTAGE.md`: where every input comes from and how to fetch it. `footage/SHA256SUMS.txt` has the hashes.
+- `requirements.txt`: Python packages (Python 3.12+). The `ffmpeg` binary is also required.
+
+## Reproducing
+1. `python3 -m venv venv && . venv/bin/activate && pip install -r requirements.txt`
+2. Fetch the footage (FOOTAGE.md).
+3. Tests 1–3: see TESTS_1-3.md. The decode/residual cache in `work/` takes about 50 GB.
+4. Test 4: see test4_clouds/README.md. It needs the photographer's RAW archive and the Wikimedia controls (FOOTAGE.md).
+5. Test 5: run from the repo root: `sh test5_sensors/code/extract_frames.sh; python3 test5_sensors/code/drone_stats.py; python3 test5_sensors/code/stereo_disparity.py; python3 test5_sensors/code/stereo_map.py; python3 test5_sensors/code/sat_text_and_speed.py`.
+
+Large intermediates (residual caches, `.npz` files over 5 MB) are not included. Every number in the READMEs can be regenerated.
+
+## Limitations (read before citing)
+- **The originals are unavailable.** The drone copy is YouTube's 2016 re-encode. The satellite copy is the 2014 *side-by-side 3D* rendition (horizontally squeezed). At least two lossy generations sit between the source and these pixels, so null results (satellite Tests 1 and 3) are weak.
+- **Methods changed after seeing data** (all disclosed in TESTS_1-3.md and test4_clouds/README.md):
+  - Test 1 v1 (pre-registered) was uninformative because scene and codec texture dominated. Test 1 v2 added a paired design, temporal high-pass, lags counted in unique frames, peak scores, the 16-px displacement count and calibration clips.
+  - The baseline roll was changed from 97 to 96 px.
+  - Test 2 v1 registration failed and v2 uses a scale search.
+  - Test 3 added a peak-sharpness measure.
+  - Test 4's dense and thumbnail runs are post-hoc sensitivity checks. One run was relabelled after a bug.
+  - Test 5 analyses were chosen after viewing the clips.
+- The controls are lower-bitrate modern YouTube encodes. Synthetic calibration clips partly make up for this.
+- **Test 4 dating:** CR2 EXIF and zip times say 2012-01-25, but these can be edited. The Textures.com photo-record dates (Oct 2014) are a site-wide re-ingestion artifact. Wayback shows sibling sets' thumbnails in 2013 and Feb 2014 but no capture of Aerials0028 itself, and web.archive.org could not be opened from the analysis machine.
+- **Test 5:**
+  - The speed estimate depends on the plane-length scale and on parallax from a moving low-orbit camera.
+  - The daylight argument relies on the official radar and Inmarsat timeline.
+  - The 3D row gradient alone could come from an oblique view. The plane having no depth of its own is the stronger point.
+  - The drone palette and missing symbology could come from re-display or cropping.
+- This is statistical and physical evidence, not proof of who made the clips or how.
+
+## Third-party material
+- **Not included:** video files, the photographer's RAW files, Textures.com images, Wikimedia images, or the nyxwulf ffmpeg log. They are referenced by URL or ID in FOOTAGE.md.
+- **Included under fair use for commentary/analysis:** small video stills and contact sheets (`out/frames/`, `test5_sensors/frames/`) and plots containing small crops of the video and of the claimed stock photo (`test4_clouds/plots/overlay_*.png`). Rights stay with their owners.
+- **Code** is MIT-licensed (LICENSE).

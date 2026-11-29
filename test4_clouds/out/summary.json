@@ -1,0 +1,1218 @@
+{
+ "main": {
+  "claimed": {
+   "n_refs": 6,
+   "n_trials": 144,
+   "max_inliers": 30,
+   "best_per_ref": {
+    "IMG_1840": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1841": [
+     4,
+     -0.194,
+     "id",
+     "sat_f1400.png"
+    ],
+    "IMG_1842": [
+     4,
+     0.084,
+     "id",
+     "sat_f1200.png"
+    ],
+    "IMG_1843": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1844": [
+     30,
+     0.612,
+     "hflip",
+     "sat_f1400.png"
+    ],
+    "IMG_1845": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 7,
+    "max": 0.6127016030546892,
+    "p95": 0.6126117053786916
+   }
+  },
+  "control_same_flight": {
+   "n_refs": 13,
+   "n_trials": 312,
+   "max_inliers": 5,
+   "best_per_ref": {
+    "IMG_1827": [
+     5,
+     -0.112,
+     "id",
+     "sat_f1400.png"
+    ],
+    "IMG_1828": [
+     5,
+     0.002,
+     "id",
+     "sat_f1400.png"
+    ],
+    "IMG_1829": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1830": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1831": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1832": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1833": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1834": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1837": [
+     5,
+     -0.018,
+     "rot180",
+     "sat_f1400.png"
+    ],
+    "IMG_1839": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1853": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1854": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1855": [
+     4,
+     0.105,
+     "id",
+     "sat_f1400.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 8,
+    "max": 0.10515844742385126,
+    "p95": 0.0985129252965979
+   }
+  },
+  "control_wikimedia": {
+   "n_refs": 22,
+   "n_trials": 528,
+   "max_inliers": 5,
+   "best_per_ref": {
+    "wm02": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm03": [
+     4,
+     0.247,
+     "hflip",
+     "sat_f1400.png"
+    ],
+    "wm04": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm05": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm06": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm07": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm08": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm09": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm10": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm11": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm12": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm13": [
+     5,
+     -0.244,
+     "id",
+     "sat_f1400.png"
+    ],
+    "wm14": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm15": [
+     5,
+     0.206,
+     "hflip",
+     "sat_f1400.png"
+    ],
+    "wm16": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm17": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm20": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm21": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm22": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm23": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm26": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm27": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 6,
+    "max": 0.24696483723165077,
+    "p95": 0.24324018513676104
+   }
+  }
+ },
+ "dense2817": {
+  "claimed": {
+   "n_refs": 6,
+   "n_trials": 408,
+   "max_inliers": 44,
+   "best_per_ref": {
+    "IMG_1840": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1841": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1842": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1843": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1844": [
+     44,
+     0.935,
+     "vflip",
+     "sat_f1600.png"
+    ],
+    "IMG_1845": [
+     5,
+     -0.023,
+     "rot180",
+     "sat_f1500.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 14,
+    "max": 0.9367283975588059,
+    "p95": 0.9366458805090536
+   }
+  },
+  "control_same_flight": {
+   "n_refs": 13,
+   "n_trials": 884,
+   "max_inliers": 5,
+   "best_per_ref": {
+    "IMG_1827": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1828": [
+     4,
+     0.269,
+     "rot180",
+     "sat_f1400.png"
+    ],
+    "IMG_1829": [
+     4,
+     0.185,
+     "rot180",
+     "sat_f1400.png"
+    ],
+    "IMG_1830": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1831": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1832": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1833": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1834": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1837": [
+     5,
+     0.113,
+     "vflip",
+     "sat_f1400.png"
+    ],
+    "IMG_1839": [
+     5,
+     0.006,
+     "rot180",
+     "sat_f1500.png"
+    ],
+    "IMG_1853": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1854": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1855": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 12,
+    "max": 0.2689953780967114,
+    "p95": 0.2230385895352165
+   }
+  },
+  "control_wikimedia": {
+   "n_refs": 22,
+   "n_trials": 1496,
+   "max_inliers": 6,
+   "best_per_ref": {
+    "wm02": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm03": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm04": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm05": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm06": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm07": [
+     5,
+     0.096,
+     "id",
+     "sat_f1400.png"
+    ],
+    "wm08": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm09": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm10": [
+     4,
+     -0.105,
+     "rot180",
+     "sat_f1600.png"
+    ],
+    "wm11": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm12": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm13": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm14": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm15": [
+     4,
+     -0.164,
+     "hflip",
+     "sat_f1500.png"
+    ],
+    "wm16": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm17": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm20": [
+     6,
+     0.028,
+     "vflip",
+     "sat_f1400.png"
+    ],
+    "wm21": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm22": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm23": [
+     4,
+     0.08,
+     "vflip",
+     "sat_f1500.png"
+    ],
+    "wm26": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm27": [
+     5,
+     0.275,
+     "rot180",
+     "sat_f1500.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 8,
+    "max": 0.2751138341212997,
+    "p95": 0.21251920236793864
+   }
+  }
+ },
+ "dense1000": {
+  "claimed": {
+   "n_refs": 6,
+   "n_trials": 408,
+   "max_inliers": 39,
+   "best_per_ref": {
+    "IMG_1840": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1841": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1842": [
+     6,
+     0.554,
+     "vflip",
+     "sat_f0500.png"
+    ],
+    "IMG_1843": [
+     4,
+     null,
+     "vflip",
+     "sat_f1500.png"
+    ],
+    "IMG_1844": [
+     39,
+     0.934,
+     "hflip",
+     "sat_f1600.png"
+    ],
+    "IMG_1845": [
+     4,
+     -0.013,
+     "rot180",
+     "sat_f1400.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 16,
+    "max": 0.9368858695157679,
+    "p95": 0.9366114997521711
+   }
+  },
+  "control_same_flight": {
+   "n_refs": 13,
+   "n_trials": 884,
+   "max_inliers": 5,
+   "best_per_ref": {
+    "IMG_1827": [
+     4,
+     0.161,
+     "vflip",
+     "sat_f1400.png"
+    ],
+    "IMG_1828": [
+     5,
+     0.176,
+     "id",
+     "sat_f1400.png"
+    ],
+    "IMG_1829": [
+     4,
+     -0.073,
+     "id",
+     "sat_f1500.png"
+    ],
+    "IMG_1830": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1831": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1832": [
+     5,
+     0.246,
+     "hflip",
+     "sat_f1500.png"
+    ],
+    "IMG_1833": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1834": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "IMG_1837": [
+     5,
+     0.066,
+     "hflip",
+     "sat_f1500.png"
+    ],
+    "IMG_1839": [
+     4,
+     -0.26,
+     "id",
+     "sat_f1500.png"
+    ],
+    "IMG_1853": [
+     4,
+     0.028,
+     "id",
+     "sat_f1400.png"
+    ],
+    "IMG_1854": [
+     4,
+     -0.145,
+     "vflip",
+     "sat_f1600.png"
+    ],
+    "IMG_1855": [
+     5,
+     0.041,
+     "rot180",
+     "sat_f1500.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 28,
+    "max": 0.2459976269978669,
+    "p95": 0.1706700121825428
+   }
+  },
+  "control_wikimedia": {
+   "n_refs": 22,
+   "n_trials": 1496,
+   "max_inliers": 5,
+   "best_per_ref": {
+    "wm02": [
+     4,
+     -0.021,
+     "hflip",
+     "sat_f1600.png"
+    ],
+    "wm03": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm04": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm05": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm06": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm07": [
+     5,
+     0.17,
+     "rot180",
+     "sat_f1400.png"
+    ],
+    "wm08": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm09": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm10": [
+     4,
+     0.004,
+     "rot180",
+     "sat_f1500.png"
+    ],
+    "wm11": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm12": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm13": [
+     5,
+     0.056,
+     "id",
+     "sat_f1600.png"
+    ],
+    "wm14": [
+     5,
+     0.055,
+     "hflip",
+     "sat_f1500.png"
+    ],
+    "wm15": [
+     5,
+     0.022,
+     "id",
+     "sat_f1600.png"
+    ],
+    "wm16": [
+     4,
+     0.222,
+     "hflip",
+     "sat_f1600.png"
+    ],
+    "wm17": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm20": [
+     5,
+     0.39,
+     "vflip",
+     "sat_f0900.png"
+    ],
+    "wm21": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm22": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm23": [
+     4,
+     -0.17,
+     "id",
+     "sat_f1500.png"
+    ],
+    "wm26": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm27": [
+     5,
+     -0.0,
+     "id",
+     "sat_f1500.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 25,
+    "max": 0.38958271966032587,
+    "p95": 0.3723782897886793
+   }
+  }
+ },
+ "thumbs": {
+  "claimed_textures_thumb": {
+   "n_refs": 4,
+   "n_trials": 96,
+   "max_inliers": 6,
+   "best_per_ref": {
+    "Aerials0028_2_download600": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "Aerials0028_3_download600": [
+     5,
+     0.105,
+     "hflip",
+     "sat_f0000.png"
+    ],
+    "Aerials0028_4_download600": [
+     5,
+     0.604,
+     "hflip",
+     "sat_f1400.png"
+    ],
+    "Aerials0028_5_download600": [
+     6,
+     0.256,
+     "rot180",
+     "sat_f1400.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 9,
+    "max": 0.6038934923868944,
+    "p95": 0.6029555213913207
+   }
+  },
+  "control_wikimedia": {
+   "n_refs": 22,
+   "n_trials": 528,
+   "max_inliers": 6,
+   "best_per_ref": {
+    "wm02": [
+     4,
+     0.054,
+     "rot180",
+     "sat_f1400.png"
+    ],
+    "wm03": [
+     5,
+     -0.27,
+     "hflip",
+     "sat_f1200.png"
+    ],
+    "wm04": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm05": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm06": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm07": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm08": [
+     4,
+     0.055,
+     "rot180",
+     "sat_f1400.png"
+    ],
+    "wm09": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm10": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm11": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm12": [
+     4,
+     0.143,
+     "rot180",
+     "sat_f1400.png"
+    ],
+    "wm13": [
+     5,
+     0.02,
+     "vflip",
+     "sat_f1400.png"
+    ],
+    "wm14": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm15": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm16": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm17": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm20": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm21": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm22": [
+     6,
+     -0.015,
+     "rot180",
+     "sat_f1200.png"
+    ],
+    "wm23": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm26": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm27": [
+     6,
+     0.027,
+     "vflip",
+     "sat_f1400.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 14,
+    "max": 0.14338067576778601,
+    "p95": 0.11362359243485996
+   }
+  }
+ },
+ "thumbsdense": {
+  "claimed_textures_thumb": {
+   "n_refs": 4,
+   "n_trials": 272,
+   "max_inliers": 16,
+   "best_per_ref": {
+    "Aerials0028_2_download600": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "Aerials0028_3_download600": [
+     6,
+     0.238,
+     "hflip",
+     "sat_f1300.png"
+    ],
+    "Aerials0028_4_download600": [
+     16,
+     0.933,
+     "vflip",
+     "sat_f1600.png"
+    ],
+    "Aerials0028_5_download600": [
+     6,
+     0.256,
+     "rot180",
+     "sat_f1400.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 18,
+    "max": 0.9342726463846944,
+    "p95": 0.9332668356747644
+   }
+  },
+  "control_wikimedia": {
+   "n_refs": 22,
+   "n_trials": 1496,
+   "max_inliers": 6,
+   "best_per_ref": {
+    "wm02": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm03": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm04": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm05": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm06": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm07": [
+     5,
+     0.096,
+     "id",
+     "sat_f1400.png"
+    ],
+    "wm08": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm09": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm10": [
+     4,
+     -0.105,
+     "rot180",
+     "sat_f1600.png"
+    ],
+    "wm11": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm12": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm13": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm14": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm15": [
+     4,
+     -0.164,
+     "hflip",
+     "sat_f1500.png"
+    ],
+    "wm16": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm17": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm20": [
+     6,
+     0.028,
+     "vflip",
+     "sat_f1400.png"
+    ],
+    "wm21": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm22": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm23": [
+     4,
+     0.08,
+     "vflip",
+     "sat_f1500.png"
+    ],
+    "wm26": [
+     0,
+     null,
+     "id",
+     "sat_f0000.png"
+    ],
+    "wm27": [
+     5,
+     0.275,
+     "rot180",
+     "sat_f1500.png"
+    ]
+   },
+   "ncc_when_4plus_inliers": {
+    "n": 8,
+    "max": 0.2751138341212997,
+    "p95": 0.21251920236793864
+   }
+  }
+ }
+}
