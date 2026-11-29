@@ -1,0 +1,17 @@
+{
+ "n_steps": 117,
+ "whole_trail_change_sd": 2.0901827812194824,
+ "local_change_sd_all": 3.99187970161438,
+ "local_change_after_orb": {
+  "n": 13,
+  "median": -0.1563124656677246,
+  "sd": 2.7758705615997314
+ },
+ "local_change_no_orb": {
+  "n": 1775,
+  "median": 0.0005474984645843506,
+  "sd": 3.9994208812713623
+ },
+ "trail_mean_contrast_cv": 0.5667240619659424,
+ "frac_steps_whole_trail_change_gt_50pct": 0.1282051282051282
+}

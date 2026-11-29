@@ -1,0 +1,16 @@
+{
+ "n_pairs": 115,
+ "mean_curve_peak_px": 13,
+ "corr_at_0": -0.00497469330287498,
+ "peak_corr": 0.1597195083498145,
+ "per_pair_peak_median": 10.0,
+ "frac_within_2px_of_0": 0.043478260869565216,
+ "frac_9_to_17px": 0.2956521739130435,
+ "visible_length_px": {
+  "median": 145.5,
+  "iqr": [
+   62.75,
+   184.0
+  ]
+ }
+}

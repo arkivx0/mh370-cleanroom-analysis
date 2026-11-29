@@ -1,0 +1,28 @@
+{
+ "n_pairs": 89,
+ "expected_airfixed_shift_px": {
+  "median": 13.269880885743714,
+  "iqr": [
+   9.662754537608645,
+   16.713635654538468
+  ]
+ },
+ "trail": {
+  "mean_curve_peak_px": 8,
+  "peak_corr": 0.3460784455907814,
+  "corr_at_0": 0.30399039954867924,
+  "corr_at_expected": 0.2791652187323228,
+  "per_pair_peak_median": 7.0,
+  "frac_per_pair_peak_within_2px_of_0": 0.1797752808988764,
+  "frac_per_pair_peak_within_4px_of_expected": 0.3595505617977528
+ },
+ "control": {
+  "mean_curve_peak_px": 12,
+  "peak_corr": 0.21011680095414684,
+  "corr_at_0": 0.07524543635683197,
+  "corr_at_expected": 0.2087160385843749,
+  "per_pair_peak_median": 11.0,
+  "frac_per_pair_peak_within_2px_of_0": 0.02247191011235955,
+  "frac_per_pair_peak_within_4px_of_expected": 0.6067415730337079
+ }
+}

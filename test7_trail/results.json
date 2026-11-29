@@ -1,0 +1,60 @@
+{
+ "advection": {
+  "n_pairs": 117,
+  "peak_shift_px": 0.0,
+  "cc_at_0": 0.5333408697898316,
+  "cc_peak": 0.5333408697898316,
+  "expected_airfixed_shift_px_median": 12.914771602161322,
+  "expected_iqr": [
+   9.069578271822905,
+   17.455175282469224
+  ],
+  "per_pair_peak_px_median": 0.0,
+  "frac_pairs_peak_at_0": 0.2905982905982906
+ },
+ "orb_near_stations": 271,
+ "far_stations": 19355,
+ "abs_disp_near_median": 1.9969551003823653,
+ "abs_disp_far_median": 2.239091597046176,
+ "dip_near_median": 1.1767794516491372,
+ "dip_far_median": 1.0,
+ "lagged_abs_disp": {
+  "1": {
+   "same_station": 1.6728096493746367,
+   "advected": 2.235391464639895,
+   "n": 246
+  },
+  "2": {
+   "same_station": 1.8264522325025045,
+   "advected": 2.5045600383797586,
+   "n": 229
+  },
+  "3": {
+   "same_station": 1.760270982065315,
+   "advected": 3.458260419182529,
+   "n": 224
+  },
+  "4": {
+   "same_station": 1.9144451113147216,
+   "advected": 2.598731189732265,
+   "n": 227
+  },
+  "5": {
+   "same_station": 1.815240264859575,
+   "advected": 4.015611087309548,
+   "n": 202
+  }
+ },
+ "perm_null_abs_disp_near": {
+  "median": 2.5642734914293293,
+  "p95": 3.8241279759872713,
+  "p_value_ge": 0.872
+ },
+ "perm_null_dip_near": {
+  "median": 1.0,
+  "p05": 1.0,
+  "p_value_le": 1.0
+ },
+ "trail_mean_offset_frame_to_frame_sd_px": 12.910825583222335,
+ "residual_disp_sd_px": 87.22187994064166
+}

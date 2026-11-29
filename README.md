@@ -1,6 +1,6 @@
 # MH370 "teleportation" videos: clean-room forensic analysis
 
-This is an independent analysis of the two 2014 MH370 videos, the "drone/UAV" thermal clip and the "satellite" stereo clip. It runs five tests and asks whether the clips are genuine sensor recordings or composites.
+This is an independent analysis of the two 2014 MH370 videos, the "drone/UAV" thermal clip and the "satellite" stereo clip. It runs seven tests and asks whether the clips are genuine sensor recordings or composites.
 
 **Clean-room statement.** No code, data, match images, overlays or written analysis by Mick West, Metabunk, Alex Boge
 (DrestinBlack), WSAdvisor (WSA) or similar debunk or support write-ups were used. The claims being tested were taken
@@ -17,17 +17,22 @@ or our own measurements.
 | 3 | Does the grain near the plane move with the plane (satellite)? | The ring around the plane follows the background, not the plane | Inconclusive, leaning against "grain moves with plane" |
 | 4 | Is the satellite background a stock cloud photo? | Textures.com Aerials0028_4 = RAW IMG_1844 (EXIF 2012-01-25), mirrored, matches frames 1200–1600: up to 44 RANSAC inliers, NCC 0.937. In about 8,000 control trials the best control reached 6 inliers. The simulated ceiling for a true match after processing is NCC about 0.92–0.93 | **Supports stock-photo composite** for the late part of the clip. Frames 0–1100 not matched. Pre-2014 public availability of these exact images not directly verified |
 | 5 | Does either clip look like a real sensor of the claimed type? | **Drone:** rainbow palette and no symbology at all (MTS-class IR is monochrome white-hot/black-hot with dense symbology); grain cycles rather than being fixed to the sensor; the flash renders *colder* than the sky. **Satellite:** shows a sunlit daylight scene, which conflicts with the radar/Inmarsat timeline (the location would be in darkness about 18:50 UTC); geostationary orbit can't resolve this detail (about 18 m aperture needed); the 3D is a depth ramp with the plane at the clouds' depth (consistent with 2D-to-3D conversion); plane speed relative to clouds is about 93 kt (well below a 777's minimum) | Neither clip matches the claimed sensor. Some features do fit (see test5_sensors/README.md) |
+| 6 | Does resizing explain the 00:45/00:47 plane match, and does the fine noise match? | Fine residual NCC for the disputed pair is 0.31, below registered control pairs (0.40–0.46): **the fine noise does not match**, and Ashton Forbes is right on that point. But across 1,811 other same-plane pairs 2 s apart, in 10 control windows, the best structural NCC was 0.80–0.955; none reached 0.99. The disputed pair scores 0.9912. Each frame also sits in a continuous zoom ramp, so neither is a re-encode duplicate. | Resizing and re-encode do **not** explain the plane-window match. Fine-grain match is not supported |
+| 7 | Do orbs disturb the smoke trail in the satellite clip? | Across about 10 orb crossings (including 0:33–0:34), post-crossing brightness (7.1–8.6 vs no-orb median 5.0) and centreline shift (0.3–1.4 px vs no-orb median 1.5 px) stay inside normal flicker. Apparent holes are consistent with whole-trail flicker (CV 0.57) plus compression and contrast enhancement. The trail texture recedes at about 13 px per frame, matching an air-fixed contrail (expected 13.3 px). | **No measurable disturbance.** The trail is either real or a careful scene-fixed effect. Does not change the overall verdict |
 
 **Overall assessment:** about 90–95% likely that both clips are fabricated composites (CGI plane layer, looped grain, stock
-cloud background). On sensor evidence alone (Test 5) it is medium-high, about 80%.
+cloud background). On sensor evidence alone (Test 5) it is medium-high, about 80%. Tests 6 and 7 do not change this.
 Points that genuinely fit the "real" case: the drone's 4:3 frame matches RS-170 targeting-pod video; the thermal signature is plausible (warm
 airframe, hottest engines); the satellite coordinates change smoothly and sit near the Nicobar Islands, within reach of the last radar fix;
-low-orbit satellites can reach this level of detail.
+low-orbit satellites can reach this level of detail; the satellite trail recedes from the plane like an air-fixed contrail (Test 7).
+Ashton Forbes is also right that the fine noise in the 00:45/00:47 pair does not match (Test 6).
 
 ## Layout
 - `TESTS_1-3.md`: full method and results for Tests 1–3. Code in `code/`, results in `out/`, plots in `plots/`.
 - `test4_clouds/`: stock-cloud match (README, code, out, plots, provenance metadata).
 - `test5_sensors/`: comparison with real sensors (README with primary-source URLs, code, json, plots, frames).
+- `test6_forbes/`: window-control follow-up to Test 2, checking Ashton Forbes's 00:45/00:47 objections (README, code, out).
+- `test7_trail/`: orb-trail disturbance check on the satellite clip (README, code, plots, frames, json).
 - `FOOTAGE.md`: where every input comes from and how to fetch it. `footage/SHA256SUMS.txt` has the hashes.
 - `requirements.txt`: Python packages (Python 3.12+). The `ffmpeg` binary is also required.
 
@@ -37,8 +42,10 @@ low-orbit satellites can reach this level of detail.
 3. Tests 1–3: see TESTS_1-3.md. The decode/residual cache in `work/` takes about 50 GB.
 4. Test 4: see test4_clouds/README.md. It needs the photographer's RAW archive and the Wikimedia controls (FOOTAGE.md).
 5. Test 5: run from the repo root: `sh test5_sensors/code/extract_frames.sh; python3 test5_sensors/code/drone_stats.py; python3 test5_sensors/code/stereo_disparity.py; python3 test5_sensors/code/stereo_map.py; python3 test5_sensors/code/sat_text_and_speed.py`.
+6. Test 6: after the Test 1–3 cache is in `work/`, from the repo root: `python3 test6_forbes/code/window_control2.py`. See test6_forbes/README.md.
+7. Test 7: from `test7_trail/code/`, run `track.py`, `trail.py`, `kymo.py`, `advect_check.py`, `events.py` and `flicker.py` (see test7_trail/README.md).
 
-Large intermediates (residual caches, `.npz` files over 5 MB) are not included. Every number in the READMEs can be regenerated.
+Large intermediates (residual caches, `.npz` files over 5 MB, Test 7's `sat_left_gray.npy` decode cache) are not included. Every number in the READMEs can be regenerated.
 
 ## Limitations (read before citing)
 - **The originals are unavailable.** The drone copy is YouTube's 2016 re-encode. The satellite copy is the 2014 *side-by-side 3D* rendition (horizontally squeezed). At least two lossy generations sit between the source and these pixels, so null results (satellite Tests 1 and 3) are weak.
@@ -56,9 +63,11 @@ Large intermediates (residual caches, `.npz` files over 5 MB) are not included. 
   - The daylight argument relies on the official radar and Inmarsat timeline.
   - The 3D row gradient alone could come from an oblique view. The plane having no depth of its own is the stronger point.
   - The drone palette and missing symbology could come from re-display or cropping.
+- **Test 6:** the window control reuses the Test 2b registration procedure. The disputed pair itself is excluded from the 1,811 control pairs. The 0.9912 score for that pair comes from Test 2b (`out/logs/test2b.txt`).
+- **Test 7:** only one compressed copy was used (the 2014 side-by-side 3D rendition). Effects smaller than about 2 px or about 20% contrast would go undetected. The drone clip was not analysed here.
 - This is statistical and physical evidence, not proof of who made the clips or how.
 
 ## Third-party material
 - **Not included:** video files, the photographer's RAW files, Textures.com images, Wikimedia images, or the nyxwulf ffmpeg log. They are referenced by URL or ID in FOOTAGE.md.
-- **Included under fair use for commentary/analysis:** small video stills and contact sheets (`out/frames/`, `test5_sensors/frames/`) and plots containing small crops of the video and of the claimed stock photo (`test4_clouds/plots/overlay_*.png`). Rights stay with their owners.
+- **Included under fair use for commentary/analysis:** small video stills and contact sheets (`out/frames/`, `test5_sensors/frames/`, `test7_trail/frames/`) and plots containing small crops of the video and of the claimed stock photo (`test4_clouds/plots/overlay_*.png`, `test7_trail/plots/`). Rights stay with their owners.
 - **Code** is MIT-licensed (LICENSE).
