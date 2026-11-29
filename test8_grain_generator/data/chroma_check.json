@@ -1,0 +1,14 @@
+{
+ "Y": {
+  "score_at_luma_map": 0.2587553177580069,
+  "median_elsewhere": 0.004596585533887711
+ },
+ "Cb": {
+  "score_at_luma_map": 0.3524139215229689,
+  "median_elsewhere": 0.002403202278340402
+ },
+ "Cr": {
+  "score_at_luma_map": 0.21113167011148823,
+  "median_elsewhere": 0.0020761564524778824
+ }
+}

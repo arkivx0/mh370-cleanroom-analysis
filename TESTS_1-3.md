@@ -79,6 +79,8 @@ Whole-frame (same-position) correlation shows **no** peak at 32 in the drone (it
 so the frames do not plainly repeat. Strips do repeat once they are allowed to move sideways. Strong strip matches at lag 32 / 64 in the drone
 are displaced by **non-zero multiples of 16 px in 19/19 and 48/52 cases** (K=40 run); chance would be about 1/16. Controls show
 none of this. The matches cluster in unique frames ~450-1450.
+**Correction (Test 8):** a finer scan over lags 1–259 shows the primary cycle is **64** unique frames (also 128/192/256), with 32 a weaker half-cycle. The 16-px codec block grid also inflates matches at 16-px shifts in any frame pair, so the 19/19 and 48/52 counts overstate the effect. With a baseline from non-cycle lags, the repeats and the 16-px-multiple shifts still hold. See test8_grain_generator/README.md.
+
 Verdict: **drone supports West's repeating, strip-reshuffled noise claim**, reproduced independently with my own method. Satellite: **inconclusive**.
 My detector finds nothing there, but this copy is the horizontally squeezed stereo version with only 586 unique frames, so a null here is weak.
 

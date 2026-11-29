@@ -1,0 +1,23 @@
+{
+ "same_window": {
+  "hits": 2335,
+  "trials": 10816,
+  "rate": 0.2159
+ },
+ "distant_window": {
+  "hits": 222,
+  "trials": 2624,
+  "rate": 0.0846
+ },
+ "shuffled": {
+  "hits": 191,
+  "trials": 10816,
+  "rate": 0.0177
+ },
+ "lag61_same_window": {
+  "hits": 6,
+  "trials": 96,
+  "rate": 0.0625
+ },
+ "chance_rate_pm1px": 0.0031
+}

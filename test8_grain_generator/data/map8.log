@@ -1,0 +1,21 @@
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: invalid value encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: divide by zero encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+/workspace/mh370-cleanroom/test8_grain_generator/code/map8.py:14: RuntimeWarning: divide by zero encountered in divide
+  out[i, :, 0] = S.argmax(1); out[i, :, 1] = S.max(1); out[i, :, 2] = (S.max(1) - med) / mad
+done (2013, 6, 120, 3)
