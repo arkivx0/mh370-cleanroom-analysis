@@ -1,6 +1,6 @@
 # MH370 "teleportation" videos: clean-room forensic analysis
 
-This is an independent analysis of the two 2014 MH370 videos, the "drone/UAV" thermal clip and the "satellite" stereo clip. It runs eight tests and asks whether the clips are genuine sensor recordings or composites.
+This is an independent analysis of the two 2014 MH370 videos, the "drone/UAV" thermal clip and the "satellite" stereo clip. It runs nine tests and asks whether the clips are genuine sensor recordings or composites.
 
 **Clean-room statement.** No code, data, match images, overlays or written analysis by Mick West, Metabunk, Alex Boge
 (DrestinBlack), WSAdvisor (WSA) or similar debunk or support write-ups were used. The claims being tested were taken
@@ -20,13 +20,14 @@ or our own measurements.
 | 6 | Does resizing explain the 00:45/00:47 plane match, and does the fine noise match? | Fine residual NCC for the disputed pair is 0.31, below registered control pairs (0.40–0.46): **the fine noise does not match**, and Ashton Forbes is right on that point. But across 1,811 other same-plane pairs 2 s apart, in 10 control windows, the best structural NCC was 0.80–0.955; none reached 0.99. The disputed pair scores 0.9912. Each frame also sits in a continuous zoom ramp, so neither is a re-encode duplicate. | Resizing and re-encode do **not** explain the plane-window match. Fine-grain match is not supported |
 | 7 | Do orbs disturb the smoke trail in the satellite clip? | Across about 10 orb crossings (including 0:33–0:34), post-crossing brightness (7.1–8.6 vs no-orb median 5.0) and centreline shift (0.3–1.4 px vs no-orb median 1.5 px) stay inside normal flicker. Apparent holes are consistent with whole-trail flicker (CV 0.57) plus compression and contrast enhancement. The trail texture recedes at about 13 px per frame, matching an air-fixed contrail (expected 13.3 px). | **No measurable disturbance.** The trail is either real or a careful scene-fixed effect. Does not change the overall verdict |
 | 8 | Was the drone grain made by After Effects "Add Grain" (from Visual Infinity's Grain Surgery)? | The noise is synthetic. It repeats on a **64-frame** cycle (weaker at 32/96). Full-height columns move **sideways only**, in 32/48-px blocks, by whole **multiples of 16 px** (88–94% of strong matches; 1–3.5% unshifted). Colour channels follow the same map. Held-out predictions: chaining the 64-frame maps predicts the 128-frame match 27.4% of the time (shuffled 2.7%, random 0.16%); an even-frame map predicts odd frames 21.6% of the time (distant window 8.5%, shuffled 1.8%, chance 0.3%). The 2003 Grain Surgery 2 Photoshop demo (archived 2004 magazine cover disc) installed under Wine but produced no grain in a non-Photoshop host, and as a still-image plug-in it has no time axis anyway; After Effects was not available | **Inconclusive** on Add Grain specifically. The structure fits Adobe's own description (grain positions moved between frames, a finite set of seed variations) but is not unique to it. Rules out sensor noise, simple grain loops and single sliding plates |
+| 9 | Is the end flash/"implosion" the stock Pyromania "ShockWave Explosion" (SHOCKWV.MOV, also in Duke Nukem 3D)? | **Asset date:** the 1996 Duke Nukem 3D shareware data file (CRC32 0x983AD923, a checksum listed in a 2006 source tree) contains SHOCKWV frames 3→14 *in order* as tiles 1360–1372 (r = 0.92–0.99; from frame 6 on SHOCKWV beats the other elements by 0.09–0.23, e.g. 0.99 vs 0.76). **Drone:** on ring/edge structure (band-pass NCC) SHOCKWV is the best real Pyromania element for all 3 distinct flash images: 0.47 vs 0.24 (BIGX), 0.12 vs 0.10, 0.26 vs ≤0.11. A synthetic ring ties SHOCKWV on one image (0.26). Plain NCC does not discriminate (all 0.7–0.88). Best frames 7, 3, 4 suggest partly reversed playback. **Satellite:** the one saturated flash image matches everything equally (SHOCKWV 0.82, best control 0.84). Stereo puts the flash at the cloud deck's depth (residual −0.09 px vs background SD 0.43), not the plane's (+0.50) | Drone: **likely** SHOCKWV (real margin, not pixel-perfect on this copy). The element provably existed by 1996, so the 2017 Archive.org zip dates don't matter. Satellite: **inconclusive** |
 
 **Overall assessment:** about 90–95% likely that both clips are fabricated composites (CGI plane layer, looped grain, stock
-cloud background). On sensor evidence alone (Test 5) it is medium-high, about 80%. Tests 6, 7 and 8 do not change this.
+cloud background). On sensor evidence alone (Test 5) it is medium-high, about 80%. Tests 6, 7, 8 and 9 do not change this.
 Points that genuinely fit the "real" case: the drone's 4:3 frame matches RS-170 targeting-pod video; the thermal signature is plausible (warm
 airframe, hottest engines); the satellite coordinates change smoothly and sit near the Nicobar Islands, within reach of the last radar fix;
 low-orbit satellites can reach this level of detail; the satellite trail recedes from the plane like an air-fixed contrail (Test 7).
-Ashton Forbes is also right that the fine noise in the 00:45/00:47 pair does not match (Test 6), and that a grain-tool "match" is unproven without the generator in hand: Test 8 could not reproduce Add Grain's output.
+Ashton Forbes is also right that the fine noise in the 00:45/00:47 pair does not match (Test 6), and that a grain-tool "match" is unproven without the generator in hand: Test 8 could not reproduce Add Grain's output. On the flash (Test 9), questioning the 2017 zip and 2007 MOV dates was reasonable (the 1996 game file is what settles it). The drone match is not pixel-perfect, the satellite flash cannot be tied to SHOCKWV by these methods, and VCE's 1998 page lists 42 frames against 36 in the archive copy, which is unexplained.
 
 ## Layout
 - `TESTS_1-3.md`: full method and results for Tests 1–3. Code in `code/`, results in `out/`, plots in `plots/`.
@@ -35,6 +36,7 @@ Ashton Forbes is also right that the fine noise in the 00:45/00:47 pair does not
 - `test6_forbes/`: window-control follow-up to Test 2, checking Ashton Forbes's 00:45/00:47 objections (README, code, out).
 - `test7_trail/`: orb-trail disturbance check on the satellite clip (README, code, plots, frames, json).
 - `test8_grain_generator/`: precise map of the drone noise's repeat structure and the Add Grain / Grain Surgery check (README, code, json, plots, provenance hashes for the demo installer; no binaries).
+- `test9_flash/`: flash vs Pyromania SHOCKWV, Duke Nukem 3D 1996 tile dating, satellite flash match and stereo (README, code, json, plots, video frames, asset hashes; no Pyromania or Duke3D files).
 - `FOOTAGE.md`: where every input comes from and how to fetch it. `footage/SHA256SUMS.txt` has the hashes.
 - `requirements.txt`: Python packages (Python 3.12+). The `ffmpeg` binary is also required.
 
@@ -47,6 +49,7 @@ Ashton Forbes is also right that the fine noise in the 00:45/00:47 pair does not
 6. Test 6: after the Test 1–3 cache is in `work/`, from the repo root: `python3 test6_forbes/code/window_control2.py`. See test6_forbes/README.md.
 7. Test 7: from `test7_trail/code/`, run `track.py`, `trail.py`, `kymo.py`, `advect_check.py`, `events.py` and `flicker.py` (see test7_trail/README.md).
 8. Test 8: after the Test 1–3 cache is in `work/`, from `test8_grain_generator/code/` run `map32.py 0 1980`, `map8.py`, `lagscan.py`, then `an4.py`, `heldout_a.py`, `heldout_b.py`, `chroma.py`, `make_structure_json.py`, `plot_kymo.py`, `plot_summary.py` (see test8_grain_generator/README.md).
+9. Test 9: fetch the Pyromania zips and Duke3D shareware GRP (hashes in test9_flash/data/), then from `test9_flash/` run the scripts listed in test9_flash/README.md.
 
 Large intermediates (residual caches, `.npz` files over 5 MB, Test 7's `sat_left_gray.npy` decode cache) are not included. Every number in the READMEs can be regenerated.
 
@@ -69,9 +72,10 @@ Large intermediates (residual caches, `.npz` files over 5 MB, Test 7's `sat_left
 - **Test 6:** the window control reuses the Test 2b registration procedure. The disputed pair itself is excluded from the 1,811 control pairs. The 0.9912 score for that pair comes from Test 2b (`out/logs/test2b.txt`).
 - **Test 7:** only one compressed copy was used (the 2014 side-by-side 3D rendition). Effects smaller than about 2 px or about 20% contrast would go undetected. The drone clip was not analysed here.
 - **Test 8:** the candidate generator was not run (the Grain Surgery demo produced no output outside Photoshop, and After Effects was unavailable), so no generator-based prediction was possible; the held-out tests check the measured structure only. Detection works only in flat-sky frames (unique frames about 450–1450). The Grain Surgery binaries are not redistributed; only hashes and the archive.org source are given.
+- **Test 9:** one degraded thermal-palette re-encode of the drone clip. The hoaxer's colour, blur and masking steps were not modelled, so absolute scores are low. Controls are 9 other Pyromania elements plus synthetic rings, not every explosion element. Game tiles were compared at 64×64. The satellite stereo result is weak because real aircraft-to-cloud parallax at satellite range is small. The 2007 *Killing Time* comparison and HD/Pond5 versions were not tested. The 1998 VCE page was read through a search-index copy of the Wayback snapshot.
 - This is statistical and physical evidence, not proof of who made the clips or how.
 
 ## Third-party material
 - **Not included:** video files, the photographer's RAW files, Textures.com images, Wikimedia images, or the nyxwulf ffmpeg log. They are referenced by URL or ID in FOOTAGE.md.
-- **Included under fair use for commentary/analysis:** small video stills and contact sheets (`out/frames/`, `test5_sensors/frames/`, `test7_trail/frames/`) and plots containing small crops of the video and of the claimed stock photo (`test4_clouds/plots/overlay_*.png`, `test7_trail/plots/`). Rights stay with their owners.
+- **Included under fair use for commentary/analysis:** small video stills and contact sheets (`out/frames/`, `test5_sensors/frames/`, `test7_trail/frames/`, `test9_flash/frames/`) and plots containing small crops of the video and of the claimed stock photo (`test4_clouds/plots/overlay_*.png`, `test7_trail/plots/`, and `test9_flash/plots/`, which contain small crops of Pyromania SHOCKWV frames and Duke Nukem 3D tiles). The Pyromania and Duke3D files themselves are not redistributed. Rights stay with their owners.
 - **Code** is MIT-licensed (LICENSE).
