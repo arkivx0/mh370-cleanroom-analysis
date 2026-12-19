@@ -1,0 +1,60 @@
+{
+  "input": "ny_h265-lossless-uav-capture-regicide-anon.mp4",
+  "frames": [
+    {
+      "frame": 1274,
+      "top_orb": [
+        354.6,
+        90.4
+      ],
+      "bottom_orb": [
+        436.1,
+        508.9
+      ],
+      "orb_spacing_px": 426.3,
+      "jet_width_px": 258
+    },
+    {
+      "frame": 1275,
+      "top_orb": [
+        317.9,
+        129.0
+      ],
+      "bottom_orb": [
+        420.5,
+        487.4
+      ],
+      "orb_spacing_px": 372.8,
+      "jet_width_px": 276
+    },
+    {
+      "frame": 1276,
+      "top_orb": [
+        318.1,
+        156.1
+      ],
+      "bottom_orb": [
+        425.2,
+        451.8
+      ],
+      "orb_spacing_px": 314.5,
+      "jet_width_px": 263
+    },
+    {
+      "frame": 1277,
+      "top_orb": [
+        352.8,
+        202.7
+      ],
+      "bottom_orb": [
+        450.6,
+        441.7
+      ],
+      "orb_spacing_px": 258.3,
+      "jet_width_px": 245
+    }
+  ],
+  "orb_spacing_change_pct": -39.4,
+  "jet_width_change_pct": -5.0,
+  "method": "orb centres = intensity-weighted centroids (B + 1.5*G) in windows above y=235 and below y=415; jet width = horizontal span of G > 80 within x 160-1120"
+}

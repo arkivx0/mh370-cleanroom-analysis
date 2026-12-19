@@ -1,0 +1,71 @@
+{
+  "input": "ny_h265-lossless-uav-capture-regicide-anon.mp4",
+  "frames": [
+    0,
+    239
+  ],
+  "fps": 24.0,
+  "wing_edge": {
+    "method": "green channel, sub-pixel crossing of level 100 at the wing's lower edge, mean over columns 350-1049",
+    "vertical_range_px": 4.759,
+    "min_px": -3.679,
+    "max_px": 1.08,
+    "std_px": 0.95,
+    "left_half_vs_right_half_r": 0.99055
+  },
+  "nose": {
+    "method": "phase correlation of green-channel ROI y230-660, x165-330 vs frame 0",
+    "vertical_range_px": 5.281,
+    "horizontal_range_px": 3.698,
+    "vertical_r_with_wing": 0.82802
+  },
+  "hi_vs_lo_wing_frames": {
+    "definition": "mean of 30 frames with highest wing position minus mean of 30 frames with lowest",
+    "reticle_corner_xy": [
+      434,
+      179
+    ],
+    "wing_dy_px": 3.142,
+    "nose_dy_px": 3.164,
+    "reticle_dy_px": 0.042,
+    "reticle_to_wing_ratio": 0.013
+  },
+  "spectrum_wing": {
+    "nyquist_12Hz_bin_power_pct": 10.9,
+    "even_minus_odd_frame_offset_px": 0.586,
+    "band_power_pct": {
+      "0-2 Hz": 43.4,
+      "2-4 Hz": 20.1,
+      "4-6 Hz": 10.3,
+      "6-8 Hz": 8.6,
+      "8-10 Hz": 3.9,
+      "10-12 Hz": 13.9
+    },
+    "turning_points": 151,
+    "turning_points_per_s": 15.1,
+    "zero_crossings": 92,
+    "zero_crossings_per_s": 9.2,
+    "lag1_autocorr": 0.391,
+    "lag2_autocorr": 0.1615,
+    "peak_freq_hz_above_1Hz": 12.0
+  },
+  "spectrum_nose": {
+    "nyquist_12Hz_bin_power_pct": 4.5,
+    "even_minus_odd_frame_offset_px": 0.488,
+    "band_power_pct": {
+      "0-2 Hz": 39.8,
+      "2-4 Hz": 22.1,
+      "4-6 Hz": 13.6,
+      "6-8 Hz": 10.6,
+      "8-10 Hz": 5.9,
+      "10-12 Hz": 7.9
+    },
+    "turning_points": 153,
+    "turning_points_per_s": 15.3,
+    "zero_crossings": 93,
+    "zero_crossings_per_s": 9.3,
+    "lag1_autocorr": 0.3729,
+    "lag2_autocorr": 0.1402,
+    "peak_freq_hz_above_1Hz": 0.1
+  }
+}
